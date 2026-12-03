@@ -13,9 +13,3 @@ Examinez le javadoc des différentes méthodes pour voir les spécifications exa
 qui doit être implémenté.
 
 Avec la commande mvn `javadoc:javadoc` vous pouvez générer la documentation du code à implémenter, qui se trouvera dans `target/reports/apidocs/index.html`
-
-## Notes :
-Ce projet utilise [Lombok](https://projectlombok.org/) pour réduire le code "boilerplate" (getters, setters, constructeurs, etc.).
-Il est possible que votre IDE nécessite un plugin pour supporter Lombok.
-La dépendance Lombok est déjà incluse dans le fichier `pom.xml`.
-La documentation de Lombok est disponible ici : https://projectlombok.org/features/all

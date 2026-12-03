@@ -1,25 +1,30 @@
 package garages;
 
-import lombok.Getter;
-import lombok.NonNull;
-import lombok.RequiredArgsConstructor;
-import lombok.ToString;
-
 import java.io.PrintStream;
-import java.util.*;
+import java.util.Set;
 
 /**
  * Représente une voiture qui peut être stationnée dans des garages.
  */
-@RequiredArgsConstructor
-@ToString
 public class Voiture {
 
-	@Getter
-	@NonNull
 	private final String immatriculation;
-	@ToString.Exclude // On ne veut pas afficher les stationnements dans toString
-	private final List<Stationnement> myStationnements = new LinkedList<>();
+
+	public Voiture(String immatriculation) {
+		if (immatriculation == null) {
+			throw new NullPointerException("immatriculation is marked non-null but is null");
+		}
+		this.immatriculation = immatriculation;
+	}
+
+	public String getImmatriculation() {
+		return immatriculation;
+	}
+
+	@Override
+	public String toString() {
+		return "Voiture(immatriculation=" + immatriculation + ")";
+	}
 
 	/**
 	 * Fait rentrer la voiture au garage
@@ -29,10 +34,10 @@ public class Voiture {
 	 * @throws IllegalStateException Si déjà dans un garage
 	 */
 	public void entreAuGarage(Garage g) throws IllegalStateException {
+		throw new UnsupportedOperationException("Pas encore implémenté");
+		// TODO: Implémenter cette méthode
 		// Et si la voiture est déjà dans un garage ?
 
-		Stationnement s = new Stationnement(this, g);
-		myStationnements.add(s);
 	}
 
 	/**

@@ -66,7 +66,7 @@ class GarageTest {
 			voitureISIS.sortDuGarage(); // Que doit-il se passer ?
 			// Then: on doit avoir une exception
 			// Si on arrive ici, il n'y a pas eu d'exception, échec
-			fail();
+			fail("On ne doit pas pouvoir sortir une voiture qui n'est pas dans un garage.");
 		} catch (IllegalStateException e) {
 			// Si on arrive ici, il y a eu une exception, c'est ce qui est attendu
 		}
